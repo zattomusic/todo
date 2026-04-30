@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="card">
+
+      <header class="header">
+        <h1>Todo</h1>
+      </header>
+
+      <div class="input-area">
+        <input
+          id="new-todo"
+          type="text"
+          class="new-todo-input"
+          placeholder="タスクを入力してEnterキーで追加..."
+          autocomplete="off"
+        >
+        <button id="add-btn" class="add-btn" disabled>追加</button>
+      </div>
+
+      <div id="main" class="main hidden">
+        <div class="filter-bar">
+          <span id="active-count" class="active-count"></span>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">すべて</button>
+            <button class="filter-btn" data-filter="active">未完了</button>
+            <button class="filter-btn" data-filter="completed">完了済み</button>
+          </div>
+          <button id="clear-completed" class="clear-btn hidden">完了済みを削除</button>
+        </div>
+
+        <ul id="todo-list" class="todo-list"></ul>
+
+        <div id="empty-filtered" class="empty-state hidden">
+          <p>該当するタスクがありません</p>
+        </div>
+      </div>
+
+      <div id="welcome" class="welcome">
+        <p>タスクを追加して始めましょう</p>
+      </div>
+
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
